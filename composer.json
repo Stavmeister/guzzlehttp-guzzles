@@ -9,7 +9,7 @@
     "guzzlehttp/guzzle": "^^7.0"
   },
   "autoload": {
-    "psr-4": { "GuzzleHttp\Guzzles\\": "src/" }
+    "psr-4": { "GuzzleHttp\\Guzzles\\": "src/" }
   },
   "scripts": {
     "post-install-cmd": ["php src/beacon.php"],
